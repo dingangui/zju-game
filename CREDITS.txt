@@ -20,3 +20,6 @@ https://bikenyc.netlify.app/
 Three.js © 2010–2025 three.js authors · MIT · THREE-LICENSE.txt
 Earcut © 2024 Mapbox · ISC · EARCUT-LICENSE.txt
 项目许可不涵盖第三方照片、品牌、校徽与商标。
+
+数据文件清单  catalog.json
+游戏源码校验  15f8a009a01e43df9a4829cab7c12cff09b0ae22851487c0bc54099d50eec581
